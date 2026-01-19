@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grey House Plomari</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #f5f5f5;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .box {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    a {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Grey House Plomari</h1>
+  <p>Your home by the sea on the island of Lesvos</p>
+</header>
+
+<section>
+  <h2>Welcome</h2>
+  <p>
+    Grey House Plomari is a renovated seaside house located in the heart of Plomari, Lesvos.
+    Perfect for travelers, remote workers, and anyone looking for peace, sea vibes and authenticity.
+  </p>
+</section>
+
+<section>
+  <h2>Why Grey House</h2>
+  <div class="features">
+    <div class="box">
+      🌊 Sea view & relaxing atmosphere
+    </div>
+    <div class="box">
+      💻 Fast internet & ergonomic workspace
+    </div>
+    <div class="box">
+      🐾 Pet-friendly – all pets (including humans) are welcome
+    </div>
+    <div class="box">
+      🏡 Fully equipped renovated house
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Perfect for Remote Work</h2>
+  <p>
+    Work remotely with everything you need: fast Wi-Fi, a comfortable chair,
+    nearby restaurants and markets, and the sound of the sea during your breaks.
+  </p>
+</section>
+
+<section>
+  <h2>Location</h2>
+  <p>
+    Located in Plomari, famous for ouzo, beaches and authentic Greek life.
+    Ideal for long stays and slow living.
+  </p>
+</section>
+
+<section>
+  <h2>Contact & Booking</h2>
+  <p>
+    📩 Email: your@email.com <br>
+    📷 Instagram: <a href="#">@greyhouseplomari</a>
+  </p>
+</section>
+
+<footer>
+  <p>© Grey House Plomari</p>
+</footer>
+
+</body>
+</html>
